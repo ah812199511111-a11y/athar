@@ -1,4 +1,4 @@
-const V = 'ring-v17';
+const V = 'ring-v18';
 const P = 'ring-';
 const MEDIA = P + 'media';
 const MF = P + 'mf';
